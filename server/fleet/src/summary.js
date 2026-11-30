@@ -65,7 +65,7 @@ function firewallOf(fw) {
 
 // → { status: "active" | "inactive" | "installed" | "none" | "not-reported"
 //   | "unknown", text }. null is the app's "nothing to report" on Linux, where
-// antivirus is rare (CLAUDE.md); an empty list, on Windows or macOS, is a
+// antivirus is rare (AGENTS.md); an empty list, on Windows or macOS, is a
 // real "none detected", which the filter should catch.
 function antivirusOf(av) {
   if (av == null) return { status: "not-reported", text: "None reported" };

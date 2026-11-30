@@ -18,7 +18,7 @@ Windows it is on PATH.
 
 ## How to work
 
-1. Get oriented: `CLAUDE.md` (conventions and decisions already made), README,
+1. Get oriented: `AGENTS.md` (conventions and decisions already made), README,
    package.json, build.js, main.js, the `app/` source, tests,
    `.github/workflows`, `tools/`, `postman/`, and recent `git log`. The open
    to-do list is private, in `../workstation-scanner-notes/TODO.md`; check it

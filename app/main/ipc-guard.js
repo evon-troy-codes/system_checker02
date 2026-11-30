@@ -2,7 +2,7 @@
 //
 // Kept out of main.js so it can be tested without Electron. It's the check
 // every IPC handler runs first, and it has gone wrong before: comparing URLs
-// refused every call from an install path holding % or [ ] (CLAUDE.md).
+// refused every call from an install path holding % or [ ] (AGENTS.md).
 
 // IPC is answered only for the top frame of a window this process opened on
 // its own page. Nothing else should ever load, but if something did (a bug, an

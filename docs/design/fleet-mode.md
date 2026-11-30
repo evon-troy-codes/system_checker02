@@ -401,7 +401,7 @@ Each phase ends with a release.
 
 ## Testing
 
-Following the repo's conventions (`CLAUDE.md`):
+Following the repo's conventions (`AGENTS.md`):
 
 - **Pure functions with sample input:** validating the managed settings
   (missing, malformed, non-https, unknown fields), parsing `reg query`'s
